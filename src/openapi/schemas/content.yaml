@@ -572,7 +572,7 @@ components:
         endpoint:
           type: string # /2/timeline/feedback.json?feedback_type=...
 
-    TimelineMessagePrompt: # subscription upsell on UserSuperFollowTweets, Community Notes explainers
+    TimelineMessagePrompt: # subscription upsell on UserSuperFollowTweets, Community Notes explainers, an offer at the top of HomeLatestTimeline
       required:
         - "__typename"
         - "content"
@@ -582,24 +582,56 @@ components:
           $ref: "./typename.yaml#/components/schemas/TypeName" # TimelineMessagePrompt
         content:
           $ref: "#/components/schemas/TimelineMessagePromptContent"
+        impressionCallbacks:
+          type: array
+          items:
+            $ref: "./instruction.yaml#/components/schemas/Callback"
         itemType:
           $ref: "#/components/schemas/ContentItemType" # TimelineMessagePrompt
 
     TimelineMessagePromptContent:
       required:
         - "contentType"
-        - "headerText"
       properties:
         bodyRichText:
           $ref: "#/components/schemas/TimelineMessagePromptRichText"
         bodyText:
           type: string
         contentType:
-          type: string # TimelineInlinePrompt, TimelineCompactPrompt, ... (UI value, X keeps adding)
+          type: string # TimelineInlinePrompt, TimelineCompactPrompt, TimelineHeaderImagePrompt, ... (UI value, X keeps adding)
+        headerImage:
+          $ref: "#/components/schemas/TimelineMessagePromptImage"
+        headerRichText:
+          $ref: "#/components/schemas/TimelineMessagePromptRichText"
         headerText:
+          type: string # absent on TimelineHeaderImagePrompt, which has optionalHeaderText (nightly 2026-11-29)
+        optionalHeaderText:
           type: string
         primaryButtonAction:
           $ref: "#/components/schemas/TimelineMessagePromptButton"
+
+    TimelineMessagePromptImage:
+      required:
+        - "imageVariants"
+      properties:
+        imageVariants:
+          type: array
+          items:
+            $ref: "#/components/schemas/TimelineMessagePromptImageVariant"
+
+    TimelineMessagePromptImageVariant:
+      required:
+        - "height"
+        - "url"
+        - "width"
+      properties:
+        height:
+          type: integer
+        url:
+          type: string
+          format: uri
+        width:
+          type: integer
 
     TimelineMessagePromptRichText:
       required:
@@ -657,8 +689,14 @@ components:
         - "dismissOnClick"
         - "url"
       properties:
+        clientEventInfo:
+          $ref: "./instruction.yaml#/components/schemas/CtaClientEventInfo"
         dismissOnClick:
           type: boolean
+        onClickCallbacks:
+          type: array
+          items:
+            $ref: "./instruction.yaml#/components/schemas/Callback"
         url:
           type: string
           format: uri

@@ -5345,6 +5345,10 @@ components:
           $ref: '#/components/schemas/TypeName'
         content:
           $ref: '#/components/schemas/TimelineMessagePromptContent'
+        impressionCallbacks:
+          items:
+            $ref: '#/components/schemas/Callback'
+          type: array
         itemType:
           $ref: '#/components/schemas/ContentItemType'
       required:
@@ -5362,8 +5366,14 @@ components:
       - text
     TimelineMessagePromptButtonAction:
       properties:
+        clientEventInfo:
+          $ref: '#/components/schemas/CtaClientEventInfo'
         dismissOnClick:
           type: boolean
+        onClickCallbacks:
+          items:
+            $ref: '#/components/schemas/Callback'
+          type: array
         url:
           format: uri
           type: string
@@ -5378,13 +5388,39 @@ components:
           type: string
         contentType:
           type: string
+        headerImage:
+          $ref: '#/components/schemas/TimelineMessagePromptImage'
+        headerRichText:
+          $ref: '#/components/schemas/TimelineMessagePromptRichText'
         headerText:
+          type: string
+        optionalHeaderText:
           type: string
         primaryButtonAction:
           $ref: '#/components/schemas/TimelineMessagePromptButton'
       required:
       - contentType
-      - headerText
+    TimelineMessagePromptImage:
+      properties:
+        imageVariants:
+          items:
+            $ref: '#/components/schemas/TimelineMessagePromptImageVariant'
+          type: array
+      required:
+      - imageVariants
+    TimelineMessagePromptImageVariant:
+      properties:
+        height:
+          type: integer
+        url:
+          format: uri
+          type: string
+        width:
+          type: integer
+      required:
+      - height
+      - url
+      - width
     TimelineMessagePromptRichText:
       properties:
         entities:
