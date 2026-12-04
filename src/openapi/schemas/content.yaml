@@ -1105,10 +1105,14 @@ components:
         - "isQuickPromote"
         - "renderSalesCtaWebsiteCard"
       properties:
+        allowSpineClicks:
+          type: boolean # ExplorePage promoted trend (nightly 2026-12-04)
         isQuickPromote:
           type: boolean
         renderSalesCtaWebsiteCard:
           type: boolean
+        showOverlayOnFirstCard:
+          type: boolean # ExplorePage promoted trend (nightly 2026-12-04)
 
     TrendImage:
       type: object
