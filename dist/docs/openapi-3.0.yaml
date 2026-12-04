@@ -2815,9 +2815,13 @@ components:
       type: object
     EventSummaryAdMetadataContainer:
       properties:
+        allowSpineClicks:
+          type: boolean
         isQuickPromote:
           type: boolean
         renderSalesCtaWebsiteCard:
+          type: boolean
+        showOverlayOnFirstCard:
           type: boolean
       required:
       - isQuickPromote
@@ -3889,7 +3893,7 @@ components:
         features:
           type: object
         grok_post_id:
-          format: uuid
+          pattern: ^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})?$
           type: string
         id_str:
           pattern: ^[0-9]+$
@@ -4012,7 +4016,7 @@ components:
         features:
           type: object
         grok_post_id:
-          format: uuid
+          pattern: ^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})?$
           type: string
         id_str:
           pattern: ^[0-9]+$

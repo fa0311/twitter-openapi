@@ -1569,7 +1569,7 @@ components:
           $ref: "#/components/schemas/MediaResults"
         grok_post_id:
           type: string
-          format: uuid
+          pattern: "^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})?$" # a UUID, or an empty string on some videos (SearchTimeline, 2026-12-04)
 
     TweetLegacyScopes:
       required:
@@ -1674,7 +1674,7 @@ components:
           $ref: "#/components/schemas/MediaResults"
         grok_post_id:
           type: string
-          format: uuid
+          pattern: "^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})?$" # a UUID, or an empty string on some videos (SearchTimeline, 2026-12-04)
 
     MediaOriginalInfo:
       required:
