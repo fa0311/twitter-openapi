@@ -62,7 +62,7 @@
     },
     "HomeLatestTimeline": {
         "@path": "/i/api/graphql/IVA5BUbeYPTrpYekQH7jiA/HomeLatestTimeline",
-        "@method": "POST",
+        "@method": "GET",
         "queryId": "IVA5BUbeYPTrpYekQH7jiA",
         "variables": {
             "count": 20,
@@ -963,9 +963,9 @@
         }
     },
     "Favoriters": {
-        "@path": "/i/api/graphql/q9xVNj4CiI9oHN3cUmFrgA/Favoriters",
+        "@path": "/i/api/graphql/JGLhZd8aiYqBdjBBcRTwNg/Favoriters",
         "@method": "GET",
-        "queryId": "q9xVNj4CiI9oHN3cUmFrgA",
+        "queryId": "JGLhZd8aiYqBdjBBcRTwNg",
         "variables": {
             "tweetId": "1349129669258448897",
             "count": 20,
@@ -989,6 +989,7 @@
             "rweb_cashtags_composer_attachment_enabled": true,
             "responsive_web_jetfuel_frame": true,
             "rweb_sports_post_context_enabled": true,
+            "x_elections_post_context_enabled": true,
             "responsive_web_grok_share_attachment_enabled": true,
             "responsive_web_grok_annotations_enabled": true,
             "articles_preview_enabled": true,
@@ -1002,7 +1003,7 @@
             "content_disclosure_ai_generated_indicator_enabled": true,
             "responsive_web_grok_show_grok_translated_post": true,
             "responsive_web_grok_analysis_button_from_backend": true,
-            "post_ctas_fetch_enabled": false,
+            "post_ctas_fetch_enabled": true,
             "freedom_of_speech_not_reach_fetch_enabled": true,
             "standardized_nudges_misinfo": true,
             "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": true,
@@ -1011,6 +1012,7 @@
             "responsive_web_nested_quote_preview_enabled": true,
             "responsive_web_grok_image_annotation_enabled": true,
             "responsive_web_grok_imagine_annotation_enabled": true,
+            "responsive_web_made_on_x_label_enabled": false,
             "responsive_web_grok_community_note_auto_translation_is_enabled": true,
             "responsive_web_enhance_cards_enabled": false
         }
@@ -1291,9 +1293,9 @@
         }
     },
     "CreateTweet": {
-        "@path": "/i/api/graphql/wR5Z_lEibLvkew3tF9w-Sg/CreateTweet",
+        "@path": "/i/api/graphql/l4hk8uVGvR-a8kzQ4nOhPA/CreateTweet",
         "@method": "POST",
-        "queryId": "wR5Z_lEibLvkew3tF9w-Sg",
+        "queryId": "l4hk8uVGvR-a8kzQ4nOhPA",
         "variables": {
             "tweet_text": "test",
             "media": {
@@ -1330,6 +1332,7 @@
             "rweb_cashtags_composer_attachment_enabled": true,
             "responsive_web_jetfuel_frame": true,
             "rweb_sports_post_context_enabled": true,
+            "x_elections_post_context_enabled": true,
             "responsive_web_grok_share_attachment_enabled": true,
             "responsive_web_grok_annotations_enabled": true,
             "responsive_web_edit_tweet_api_enabled": true,
@@ -1342,7 +1345,7 @@
             "content_disclosure_ai_generated_indicator_enabled": true,
             "responsive_web_grok_show_grok_translated_post": true,
             "responsive_web_grok_analysis_button_from_backend": true,
-            "post_ctas_fetch_enabled": false,
+            "post_ctas_fetch_enabled": true,
             "longform_notetweets_rich_text_read_enabled": true,
             "longform_notetweets_inline_media_enabled": false,
             "profile_label_improvements_pcf_label_in_post_enabled": true,
@@ -1358,6 +1361,7 @@
             "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": true,
             "responsive_web_grok_image_annotation_enabled": true,
             "responsive_web_grok_imagine_annotation_enabled": true,
+            "responsive_web_made_on_x_label_enabled": false,
             "responsive_web_graphql_timeline_navigation_enabled": true
         }
     },
@@ -2901,9 +2905,9 @@
         "queryId": "UFD9D7pipG78WFN0SJviDg"
     },
     "ListOwnerships": {
-        "@path": "/i/api/graphql/f1u5dCI80zd4-YFYSkVCVQ/ListOwnerships",
+        "@path": "/i/api/graphql/JyQg9kTLrzFPtt8QydtiNA/ListOwnerships",
         "@method": "GET",
-        "queryId": "f1u5dCI80zd4-YFYSkVCVQ",
+        "queryId": "JyQg9kTLrzFPtt8QydtiNA",
         "variables": {
             "userId": "44196397",
             "isListMemberTargetUserId": "44196397",
@@ -2926,6 +2930,7 @@
             "rweb_cashtags_composer_attachment_enabled": true,
             "responsive_web_jetfuel_frame": true,
             "rweb_sports_post_context_enabled": true,
+            "x_elections_post_context_enabled": true,
             "responsive_web_grok_share_attachment_enabled": true,
             "responsive_web_grok_annotations_enabled": true,
             "articles_preview_enabled": true,
@@ -2939,7 +2944,7 @@
             "content_disclosure_ai_generated_indicator_enabled": true,
             "responsive_web_grok_show_grok_translated_post": true,
             "responsive_web_grok_analysis_button_from_backend": true,
-            "post_ctas_fetch_enabled": false,
+            "post_ctas_fetch_enabled": true,
             "freedom_of_speech_not_reach_fetch_enabled": true,
             "standardized_nudges_misinfo": true,
             "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": true,
@@ -2948,6 +2953,7 @@
             "responsive_web_nested_quote_preview_enabled": true,
             "responsive_web_grok_image_annotation_enabled": true,
             "responsive_web_grok_imagine_annotation_enabled": true,
+            "responsive_web_made_on_x_label_enabled": false,
             "responsive_web_grok_community_note_auto_translation_is_enabled": true,
             "responsive_web_enhance_cards_enabled": false
         }
@@ -3136,9 +3142,9 @@
         }
     },
     "ListCreationRecommendedUsers": {
-        "@path": "/i/api/graphql/NCdb-TPGFi_6Tpvs3WmAFg/ListCreationRecommendedUsers",
+        "@path": "/i/api/graphql/tEkcpXd8f-TzE_-mkuOTLw/ListCreationRecommendedUsers",
         "@method": "GET",
-        "queryId": "NCdb-TPGFi_6Tpvs3WmAFg",
+        "queryId": "tEkcpXd8f-TzE_-mkuOTLw",
         "variables": {
             "listId": "1141162794290520064",
             "count": 20
@@ -3160,6 +3166,7 @@
             "rweb_cashtags_composer_attachment_enabled": true,
             "responsive_web_jetfuel_frame": true,
             "rweb_sports_post_context_enabled": true,
+            "x_elections_post_context_enabled": true,
             "responsive_web_grok_share_attachment_enabled": true,
             "responsive_web_grok_annotations_enabled": true,
             "articles_preview_enabled": true,
@@ -3173,7 +3180,7 @@
             "content_disclosure_ai_generated_indicator_enabled": true,
             "responsive_web_grok_show_grok_translated_post": true,
             "responsive_web_grok_analysis_button_from_backend": true,
-            "post_ctas_fetch_enabled": false,
+            "post_ctas_fetch_enabled": true,
             "freedom_of_speech_not_reach_fetch_enabled": true,
             "standardized_nudges_misinfo": true,
             "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": true,
@@ -3182,6 +3189,7 @@
             "responsive_web_nested_quote_preview_enabled": true,
             "responsive_web_grok_image_annotation_enabled": true,
             "responsive_web_grok_imagine_annotation_enabled": true,
+            "responsive_web_made_on_x_label_enabled": false,
             "responsive_web_grok_community_note_auto_translation_is_enabled": true,
             "responsive_web_enhance_cards_enabled": false
         }
@@ -3255,9 +3263,9 @@
         }
     },
     "ListEditRecommendedUsers": {
-        "@path": "/i/api/graphql/8VcpjisNYiVaGOemxfDJ3A/ListEditRecommendedUsers",
+        "@path": "/i/api/graphql/NS40Y5Fgobu1XJUmT_DQyw/ListEditRecommendedUsers",
         "@method": "GET",
-        "queryId": "8VcpjisNYiVaGOemxfDJ3A",
+        "queryId": "NS40Y5Fgobu1XJUmT_DQyw",
         "variables": {
             "listId": "1141162794290520064",
             "count": 20
@@ -3279,6 +3287,7 @@
             "rweb_cashtags_composer_attachment_enabled": true,
             "responsive_web_jetfuel_frame": true,
             "rweb_sports_post_context_enabled": true,
+            "x_elections_post_context_enabled": true,
             "responsive_web_grok_share_attachment_enabled": true,
             "responsive_web_grok_annotations_enabled": true,
             "articles_preview_enabled": true,
@@ -3292,7 +3301,7 @@
             "content_disclosure_ai_generated_indicator_enabled": true,
             "responsive_web_grok_show_grok_translated_post": true,
             "responsive_web_grok_analysis_button_from_backend": true,
-            "post_ctas_fetch_enabled": false,
+            "post_ctas_fetch_enabled": true,
             "freedom_of_speech_not_reach_fetch_enabled": true,
             "standardized_nudges_misinfo": true,
             "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": true,
@@ -3301,6 +3310,7 @@
             "responsive_web_nested_quote_preview_enabled": true,
             "responsive_web_grok_image_annotation_enabled": true,
             "responsive_web_grok_imagine_annotation_enabled": true,
+            "responsive_web_made_on_x_label_enabled": false,
             "responsive_web_grok_community_note_auto_translation_is_enabled": true,
             "responsive_web_enhance_cards_enabled": false
         }
