@@ -32,7 +32,6 @@ components:
         - "original_img_height"
         - "original_img_url"
         - "original_img_width"
-        - "salient_rect"
       properties:
         __typename:
           $ref: "./typename.yaml#/components/schemas/TypeName" # ApiImage
@@ -46,7 +45,7 @@ components:
         original_img_width:
           type: integer
         salient_rect:
-          $ref: "#/components/schemas/MediaSalientRect"
+          $ref: "#/components/schemas/MediaSalientRect" # absent in default_banner_media_results (nightly 2026-12-10)
 
     MediaColorInfo:
       required:
