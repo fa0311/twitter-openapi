@@ -67,7 +67,6 @@ components:
         - "image_url_small"
         - "is_high_latency"
         - "media_key"
-        - "periscope_user"
         - "ping_time"
         - "private_chat"
         - "source"
@@ -110,7 +109,7 @@ components:
           type: boolean
         media_key:
           type: string
-        periscope_user:
+        periscope_user: # absent with the web client's query fvg7sWa5OCFUjGDxzybTyw, present with zov7jwKdTlWkL1pfblnigA (2026-12-15)
           $ref: "#/components/schemas/BroadcastPeriscopeUser"
         ping_time:
           type: integer

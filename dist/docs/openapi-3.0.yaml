@@ -1216,7 +1216,6 @@ components:
       - image_url_small
       - is_high_latency
       - media_key
-      - periscope_user
       - ping_time
       - private_chat
       - source
@@ -10754,8 +10753,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: zov7jwKdTlWkL1pfblnigA
-          example: zov7jwKdTlWkL1pfblnigA
+          default: fvg7sWa5OCFUjGDxzybTyw
+          example: fvg7sWa5OCFUjGDxzybTyw
           type: string
       - content:
           application/json:
@@ -10820,8 +10819,8 @@ paths:
                   example: true
                   type: boolean
                 post_ctas_fetch_enabled:
-                  default: false
-                  example: false
+                  default: true
+                  example: true
                   type: boolean
                 premium_content_api_read_enabled:
                   default: false
@@ -11478,8 +11477,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: K05dSl4ojiEs2GConYTQeA
-          example: K05dSl4ojiEs2GConYTQeA
+          default: nQy8Wm7094iyv88IG2FXnA
+          example: nQy8Wm7094iyv88IG2FXnA
           type: string
       - content:
           application/json:
@@ -12041,8 +12040,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: m_IF9tFIf_iDPaRbree99g
-          example: m_IF9tFIf_iDPaRbree99g
+          default: Rz0LeDqLzAkvxp3-c7c9FQ
+          example: Rz0LeDqLzAkvxp3-c7c9FQ
           type: string
       - content:
           application/json:
@@ -12409,8 +12408,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: bKYFeT4aNUQDMHx4gyXIoQ
-          example: bKYFeT4aNUQDMHx4gyXIoQ
+          default: JhsGXFV-T74ynIxE1c15gg
+          example: JhsGXFV-T74ynIxE1c15gg
           type: string
       - content:
           application/json:
@@ -13338,8 +13337,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: wR5Z_lEibLvkew3tF9w-Sg
-          example: wR5Z_lEibLvkew3tF9w-Sg
+          default: l4hk8uVGvR-a8kzQ4nOhPA
+          example: l4hk8uVGvR-a8kzQ4nOhPA
           type: string
       requestBody:
         content:
@@ -13389,8 +13388,8 @@ paths:
                       example: true
                       type: boolean
                     post_ctas_fetch_enabled:
-                      default: false
-                      example: false
+                      default: true
+                      example: true
                       type: boolean
                     premium_content_api_read_enabled:
                       default: false
@@ -13448,6 +13447,10 @@ paths:
                       default: true
                       example: true
                       type: boolean
+                    responsive_web_made_on_x_label_enabled:
+                      default: false
+                      example: false
+                      type: boolean
                     responsive_web_nested_quote_preview_enabled:
                       default: true
                       example: true
@@ -13496,6 +13499,10 @@ paths:
                       default: true
                       example: true
                       type: boolean
+                    x_elections_post_context_enabled:
+                      default: true
+                      example: true
+                      type: boolean
                   required:
                   - premium_content_api_read_enabled
                   - communities_web_enable_tweet_community_results_fetch
@@ -13505,6 +13512,7 @@ paths:
                   - rweb_cashtags_composer_attachment_enabled
                   - responsive_web_jetfuel_frame
                   - rweb_sports_post_context_enabled
+                  - x_elections_post_context_enabled
                   - responsive_web_grok_share_attachment_enabled
                   - responsive_web_grok_annotations_enabled
                   - responsive_web_edit_tweet_api_enabled
@@ -13533,11 +13541,12 @@ paths:
                   - tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled
                   - responsive_web_grok_image_annotation_enabled
                   - responsive_web_grok_imagine_annotation_enabled
+                  - responsive_web_made_on_x_label_enabled
                   - responsive_web_graphql_timeline_navigation_enabled
                   type: object
                 queryId:
-                  default: wR5Z_lEibLvkew3tF9w-Sg
-                  example: wR5Z_lEibLvkew3tF9w-Sg
+                  default: l4hk8uVGvR-a8kzQ4nOhPA
+                  example: l4hk8uVGvR-a8kzQ4nOhPA
                   type: string
                 variables:
                   properties:
@@ -14415,8 +14424,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: cM7LCaFTQnUWRA1jMWH6Pg
-          example: cM7LCaFTQnUWRA1jMWH6Pg
+          default: BRj4-MwVnUewEwfXqAZpSg
+          example: BRj4-MwVnUewEwfXqAZpSg
           type: string
       - content:
           application/json:
@@ -14757,8 +14766,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: q9xVNj4CiI9oHN3cUmFrgA
-          example: q9xVNj4CiI9oHN3cUmFrgA
+          default: ZU5x5ohwYBnM5LmnN_aiVw
+          example: ZU5x5ohwYBnM5LmnN_aiVw
           type: string
       - content:
           application/json:
@@ -14838,8 +14847,8 @@ paths:
                   example: true
                   type: boolean
                 post_ctas_fetch_enabled:
-                  default: false
-                  example: false
+                  default: true
+                  example: true
                   type: boolean
                 premium_content_api_read_enabled:
                   default: false
@@ -14901,6 +14910,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                responsive_web_made_on_x_label_enabled:
+                  default: false
+                  example: false
+                  type: boolean
                 responsive_web_nested_quote_preview_enabled:
                   default: true
                   example: true
@@ -14953,6 +14966,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                x_elections_post_context_enabled:
+                  default: true
+                  example: true
+                  type: boolean
               required:
               - rweb_video_screen_enabled
               - rweb_cashtags_enabled
@@ -14970,6 +14987,7 @@ paths:
               - rweb_cashtags_composer_attachment_enabled
               - responsive_web_jetfuel_frame
               - rweb_sports_post_context_enabled
+              - x_elections_post_context_enabled
               - responsive_web_grok_share_attachment_enabled
               - responsive_web_grok_annotations_enabled
               - articles_preview_enabled
@@ -14992,6 +15010,7 @@ paths:
               - responsive_web_nested_quote_preview_enabled
               - responsive_web_grok_image_annotation_enabled
               - responsive_web_grok_imagine_annotation_enabled
+              - responsive_web_made_on_x_label_enabled
               - responsive_web_grok_community_note_auto_translation_is_enabled
               - responsive_web_enhance_cards_enabled
               type: object
@@ -16954,8 +16973,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: IVA5BUbeYPTrpYekQH7jiA
-          example: IVA5BUbeYPTrpYekQH7jiA
+          default: OU8f68yfaJlbpTNIeZc33Q
+          example: OU8f68yfaJlbpTNIeZc33Q
           type: string
       - content:
           application/json:
@@ -17269,8 +17288,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: KmJCeZ__ef1fNos7tKN_fg
-          example: KmJCeZ__ef1fNos7tKN_fg
+          default: x_pyAlrvLS_gpSMHQGEoLQ
+          example: x_pyAlrvLS_gpSMHQGEoLQ
           type: string
       - content:
           application/json:
@@ -18105,8 +18124,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: NCdb-TPGFi_6Tpvs3WmAFg
-          example: NCdb-TPGFi_6Tpvs3WmAFg
+          default: mbKE807qmwWm9ZKWR2Ptgw
+          example: mbKE807qmwWm9ZKWR2Ptgw
           type: string
       - content:
           application/json:
@@ -18176,8 +18195,8 @@ paths:
                   example: true
                   type: boolean
                 post_ctas_fetch_enabled:
-                  default: false
-                  example: false
+                  default: true
+                  example: true
                   type: boolean
                 premium_content_api_read_enabled:
                   default: false
@@ -18239,6 +18258,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                responsive_web_made_on_x_label_enabled:
+                  default: false
+                  example: false
+                  type: boolean
                 responsive_web_nested_quote_preview_enabled:
                   default: true
                   example: true
@@ -18291,6 +18314,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                x_elections_post_context_enabled:
+                  default: true
+                  example: true
+                  type: boolean
               required:
               - rweb_video_screen_enabled
               - rweb_cashtags_enabled
@@ -18308,6 +18335,7 @@ paths:
               - rweb_cashtags_composer_attachment_enabled
               - responsive_web_jetfuel_frame
               - rweb_sports_post_context_enabled
+              - x_elections_post_context_enabled
               - responsive_web_grok_share_attachment_enabled
               - responsive_web_grok_annotations_enabled
               - articles_preview_enabled
@@ -18330,6 +18358,7 @@ paths:
               - responsive_web_nested_quote_preview_enabled
               - responsive_web_grok_image_annotation_enabled
               - responsive_web_grok_imagine_annotation_enabled
+              - responsive_web_made_on_x_label_enabled
               - responsive_web_grok_community_note_auto_translation_is_enabled
               - responsive_web_enhance_cards_enabled
               type: object
@@ -18379,8 +18408,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: 8VcpjisNYiVaGOemxfDJ3A
-          example: 8VcpjisNYiVaGOemxfDJ3A
+          default: 0eEavUXZP3Wwx6HNu0WUSw
+          example: 0eEavUXZP3Wwx6HNu0WUSw
           type: string
       - content:
           application/json:
@@ -18450,8 +18479,8 @@ paths:
                   example: true
                   type: boolean
                 post_ctas_fetch_enabled:
-                  default: false
-                  example: false
+                  default: true
+                  example: true
                   type: boolean
                 premium_content_api_read_enabled:
                   default: false
@@ -18513,6 +18542,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                responsive_web_made_on_x_label_enabled:
+                  default: false
+                  example: false
+                  type: boolean
                 responsive_web_nested_quote_preview_enabled:
                   default: true
                   example: true
@@ -18565,6 +18598,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                x_elections_post_context_enabled:
+                  default: true
+                  example: true
+                  type: boolean
               required:
               - rweb_video_screen_enabled
               - rweb_cashtags_enabled
@@ -18582,6 +18619,7 @@ paths:
               - rweb_cashtags_composer_attachment_enabled
               - responsive_web_jetfuel_frame
               - rweb_sports_post_context_enabled
+              - x_elections_post_context_enabled
               - responsive_web_grok_share_attachment_enabled
               - responsive_web_grok_annotations_enabled
               - articles_preview_enabled
@@ -18604,6 +18642,7 @@ paths:
               - responsive_web_nested_quote_preview_enabled
               - responsive_web_grok_image_annotation_enabled
               - responsive_web_grok_imagine_annotation_enabled
+              - responsive_web_made_on_x_label_enabled
               - responsive_web_grok_community_note_auto_translation_is_enabled
               - responsive_web_enhance_cards_enabled
               type: object
@@ -18653,8 +18692,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: UMc_lPEeKz_WiKSY8ZT7yw
-          example: UMc_lPEeKz_WiKSY8ZT7yw
+          default: nw_39EewhGYUhqzNkxURYw
+          example: nw_39EewhGYUhqzNkxURYw
           type: string
       - content:
           application/json:
@@ -18937,8 +18976,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: vgA6FHTOKJQ1rJ7iiHc0xw
-          example: vgA6FHTOKJQ1rJ7iiHc0xw
+          default: cIhOc86jmcKGkN83jKTSaA
+          example: cIhOc86jmcKGkN83jKTSaA
           type: string
       - content:
           application/json:
@@ -19221,8 +19260,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: f1u5dCI80zd4-YFYSkVCVQ
-          example: f1u5dCI80zd4-YFYSkVCVQ
+          default: 8D-dnHD-K-cvlTwACRgdGw
+          example: 8D-dnHD-K-cvlTwACRgdGw
           type: string
       - content:
           application/json:
@@ -19297,8 +19336,8 @@ paths:
                   example: true
                   type: boolean
                 post_ctas_fetch_enabled:
-                  default: false
-                  example: false
+                  default: true
+                  example: true
                   type: boolean
                 premium_content_api_read_enabled:
                   default: false
@@ -19360,6 +19399,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                responsive_web_made_on_x_label_enabled:
+                  default: false
+                  example: false
+                  type: boolean
                 responsive_web_nested_quote_preview_enabled:
                   default: true
                   example: true
@@ -19412,6 +19455,10 @@ paths:
                   default: true
                   example: true
                   type: boolean
+                x_elections_post_context_enabled:
+                  default: true
+                  example: true
+                  type: boolean
               required:
               - rweb_video_screen_enabled
               - rweb_cashtags_enabled
@@ -19429,6 +19476,7 @@ paths:
               - rweb_cashtags_composer_attachment_enabled
               - responsive_web_jetfuel_frame
               - rweb_sports_post_context_enabled
+              - x_elections_post_context_enabled
               - responsive_web_grok_share_attachment_enabled
               - responsive_web_grok_annotations_enabled
               - articles_preview_enabled
@@ -19451,6 +19499,7 @@ paths:
               - responsive_web_nested_quote_preview_enabled
               - responsive_web_grok_image_annotation_enabled
               - responsive_web_grok_imagine_annotation_enabled
+              - responsive_web_made_on_x_label_enabled
               - responsive_web_grok_community_note_auto_translation_is_enabled
               - responsive_web_enhance_cards_enabled
               type: object
@@ -20172,8 +20221,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: HeY9oqJxWKHSTCoBXaWnHg
-          example: HeY9oqJxWKHSTCoBXaWnHg
+          default: 63hg1vX6Dhom1I4fAMqWyQ
+          example: 63hg1vX6Dhom1I4fAMqWyQ
           type: string
       - content:
           application/json:
@@ -21635,8 +21684,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: dQDdKtt882nl-Km98FJGSQ
-          example: dQDdKtt882nl-Km98FJGSQ
+          default: JSFuBgYJEe9FMyB4P9XwwA
+          example: JSFuBgYJEe9FMyB4P9XwwA
           type: string
       - content:
           application/json:
@@ -23298,8 +23347,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: ZFKu1DFS63hgrkLzR3Hsdw
-          example: ZFKu1DFS63hgrkLzR3Hsdw
+          default: Rf7jALCjMzGchW8lPvEIEw
+          example: Rf7jALCjMzGchW8lPvEIEw
           type: string
       - content:
           application/json:
