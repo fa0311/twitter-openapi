@@ -239,7 +239,6 @@ components:
       required:
       - category
       - created_at_ms
-      - hook
       - name
     AiTrendResults:
       properties:
@@ -2881,7 +2880,6 @@ components:
         promotedTrendQueryTerm:
           type: string
       required:
-      - adMetadataContainer
       - advertiser_results
       - disclosureType
       - impressionId
