@@ -3013,6 +3013,8 @@ components:
           type: string
         confirmationDisplayType:
           type: string
+        encodedFeedbackRequest:
+          type: string
         feedbackType:
           type: string
         feedbackUrl:
