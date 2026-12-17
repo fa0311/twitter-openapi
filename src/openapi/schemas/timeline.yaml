@@ -83,6 +83,8 @@ components:
           type: string
         confirmationDisplayType:
           type: string # BottomSheet, Inline, ... (UI value, X keeps adding)
+        encodedFeedbackRequest:
+          type: string
         feedbackType:
           type: string # DontLike, GiveFeedback, NotCredible, NotRelevant, SeeFewer, Dismiss, ... (X keeps adding)
         feedbackUrl:

@@ -708,7 +708,6 @@ components:
       required:
         - "category"
         - "created_at_ms"
-        - "hook"
         - "name"
       properties:
         category:
