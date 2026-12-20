@@ -1070,7 +1070,6 @@ components:
 
     EventSummaryPromotedMetadata: # TrendPromotedMetadata plus a reduced ad metadata container
       required:
-        - "adMetadataContainer"
         - "advertiser_results"
         - "disclosureType"
         - "impressionId"
