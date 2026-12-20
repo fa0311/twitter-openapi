@@ -1215,7 +1215,6 @@ components:
       - image_url_small
       - is_high_latency
       - media_key
-      - periscope_user
       - ping_time
       - private_chat
       - source
@@ -9804,8 +9803,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: zov7jwKdTlWkL1pfblnigA
-          example: zov7jwKdTlWkL1pfblnigA
+          default: fvg7sWa5OCFUjGDxzybTyw
+          example: fvg7sWa5OCFUjGDxzybTyw
           type: string
       - in: query
         name: variables
@@ -9833,7 +9832,7 @@ paths:
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "rweb_cashtags_enabled": true,
+            true, "post_ctas_fetch_enabled": true, "rweb_cashtags_enabled": true,
             "freedom_of_speech_not_reach_fetch_enabled": true, "standardized_nudges_misinfo":
             true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
@@ -9856,7 +9855,7 @@ paths:
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "rweb_cashtags_enabled": true,
+            true, "post_ctas_fetch_enabled": true, "rweb_cashtags_enabled": true,
             "freedom_of_speech_not_reach_fetch_enabled": true, "standardized_nudges_misinfo":
             true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
@@ -10133,8 +10132,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: K05dSl4ojiEs2GConYTQeA
-          example: K05dSl4ojiEs2GConYTQeA
+          default: nQy8Wm7094iyv88IG2FXnA
+          example: nQy8Wm7094iyv88IG2FXnA
           type: string
       - in: query
         name: variables
@@ -10341,8 +10340,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: m_IF9tFIf_iDPaRbree99g
-          example: m_IF9tFIf_iDPaRbree99g
+          default: Rz0LeDqLzAkvxp3-c7c9FQ
+          example: Rz0LeDqLzAkvxp3-c7c9FQ
           type: string
       - in: query
         name: variables
@@ -10509,8 +10508,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: bKYFeT4aNUQDMHx4gyXIoQ
-          example: bKYFeT4aNUQDMHx4gyXIoQ
+          default: JhsGXFV-T74ynIxE1c15gg
+          example: JhsGXFV-T74ynIxE1c15gg
           type: string
       - in: query
         name: variables
@@ -11065,8 +11064,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: wR5Z_lEibLvkew3tF9w-Sg
-          example: wR5Z_lEibLvkew3tF9w-Sg
+          default: l4hk8uVGvR-a8kzQ4nOhPA
+          example: l4hk8uVGvR-a8kzQ4nOhPA
           type: string
       requestBody:
         content:
@@ -11116,8 +11115,8 @@ paths:
                       example: true
                       type: boolean
                     post_ctas_fetch_enabled:
-                      default: false
-                      example: false
+                      default: true
+                      example: true
                       type: boolean
                     premium_content_api_read_enabled:
                       default: false
@@ -11175,6 +11174,10 @@ paths:
                       default: true
                       example: true
                       type: boolean
+                    responsive_web_made_on_x_label_enabled:
+                      default: false
+                      example: false
+                      type: boolean
                     responsive_web_nested_quote_preview_enabled:
                       default: true
                       example: true
@@ -11223,6 +11226,10 @@ paths:
                       default: true
                       example: true
                       type: boolean
+                    x_elections_post_context_enabled:
+                      default: true
+                      example: true
+                      type: boolean
                   required:
                   - premium_content_api_read_enabled
                   - communities_web_enable_tweet_community_results_fetch
@@ -11232,6 +11239,7 @@ paths:
                   - rweb_cashtags_composer_attachment_enabled
                   - responsive_web_jetfuel_frame
                   - rweb_sports_post_context_enabled
+                  - x_elections_post_context_enabled
                   - responsive_web_grok_share_attachment_enabled
                   - responsive_web_grok_annotations_enabled
                   - responsive_web_edit_tweet_api_enabled
@@ -11260,11 +11268,12 @@ paths:
                   - tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled
                   - responsive_web_grok_image_annotation_enabled
                   - responsive_web_grok_imagine_annotation_enabled
+                  - responsive_web_made_on_x_label_enabled
                   - responsive_web_graphql_timeline_navigation_enabled
                   type: object
                 queryId:
-                  default: wR5Z_lEibLvkew3tF9w-Sg
-                  example: wR5Z_lEibLvkew3tF9w-Sg
+                  default: l4hk8uVGvR-a8kzQ4nOhPA
+                  example: l4hk8uVGvR-a8kzQ4nOhPA
                   type: string
                 variables:
                   properties:
@@ -11959,8 +11968,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: cM7LCaFTQnUWRA1jMWH6Pg
-          example: cM7LCaFTQnUWRA1jMWH6Pg
+          default: BRj4-MwVnUewEwfXqAZpSg
+          example: BRj4-MwVnUewEwfXqAZpSg
           type: string
       - in: query
         name: features
@@ -12132,8 +12141,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: q9xVNj4CiI9oHN3cUmFrgA
-          example: q9xVNj4CiI9oHN3cUmFrgA
+          default: ZU5x5ohwYBnM5LmnN_aiVw
+          example: ZU5x5ohwYBnM5LmnN_aiVw
           type: string
       - in: query
         name: variables
@@ -12156,18 +12165,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           example: '{"rweb_video_screen_enabled": false, "rweb_cashtags_enabled":
             true, "profile_label_improvements_pcf_label_in_post_enabled": true, "responsive_web_profile_redirect_enabled":
@@ -12177,18 +12188,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           type: string
       responses:
@@ -13025,8 +13038,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: IVA5BUbeYPTrpYekQH7jiA
-          example: IVA5BUbeYPTrpYekQH7jiA
+          default: OU8f68yfaJlbpTNIeZc33Q
+          example: OU8f68yfaJlbpTNIeZc33Q
           type: string
       - in: query
         name: variables
@@ -13138,8 +13151,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: KmJCeZ__ef1fNos7tKN_fg
-          example: KmJCeZ__ef1fNos7tKN_fg
+          default: x_pyAlrvLS_gpSMHQGEoLQ
+          example: x_pyAlrvLS_gpSMHQGEoLQ
           type: string
       - in: query
         name: variables
@@ -13536,8 +13549,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: NCdb-TPGFi_6Tpvs3WmAFg
-          example: NCdb-TPGFi_6Tpvs3WmAFg
+          default: mbKE807qmwWm9ZKWR2Ptgw
+          example: mbKE807qmwWm9ZKWR2Ptgw
           type: string
       - in: query
         name: variables
@@ -13558,18 +13571,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           example: '{"rweb_video_screen_enabled": false, "rweb_cashtags_enabled":
             true, "profile_label_improvements_pcf_label_in_post_enabled": true, "responsive_web_profile_redirect_enabled":
@@ -13579,18 +13594,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           type: string
       responses:
@@ -13636,8 +13653,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: 8VcpjisNYiVaGOemxfDJ3A
-          example: 8VcpjisNYiVaGOemxfDJ3A
+          default: 0eEavUXZP3Wwx6HNu0WUSw
+          example: 0eEavUXZP3Wwx6HNu0WUSw
           type: string
       - in: query
         name: variables
@@ -13658,18 +13675,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           example: '{"rweb_video_screen_enabled": false, "rweb_cashtags_enabled":
             true, "profile_label_improvements_pcf_label_in_post_enabled": true, "responsive_web_profile_redirect_enabled":
@@ -13679,18 +13698,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           type: string
       responses:
@@ -13736,8 +13757,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: UMc_lPEeKz_WiKSY8ZT7yw
-          example: UMc_lPEeKz_WiKSY8ZT7yw
+          default: nw_39EewhGYUhqzNkxURYw
+          example: nw_39EewhGYUhqzNkxURYw
           type: string
       - in: query
         name: variables
@@ -13840,8 +13861,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: vgA6FHTOKJQ1rJ7iiHc0xw
-          example: vgA6FHTOKJQ1rJ7iiHc0xw
+          default: cIhOc86jmcKGkN83jKTSaA
+          example: cIhOc86jmcKGkN83jKTSaA
           type: string
       - in: query
         name: variables
@@ -13944,8 +13965,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: f1u5dCI80zd4-YFYSkVCVQ
-          example: f1u5dCI80zd4-YFYSkVCVQ
+          default: 8D-dnHD-K-cvlTwACRgdGw
+          example: 8D-dnHD-K-cvlTwACRgdGw
           type: string
       - in: query
         name: variables
@@ -13968,18 +13989,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           example: '{"rweb_video_screen_enabled": false, "rweb_cashtags_enabled":
             true, "profile_label_improvements_pcf_label_in_post_enabled": true, "responsive_web_profile_redirect_enabled":
@@ -13989,18 +14012,20 @@ paths:
             true, "c9s_tweet_anatomy_moderator_badge_enabled": true, "responsive_web_grok_analyze_button_fetch_trends_enabled":
             false, "responsive_web_grok_analyze_post_followups_enabled": true, "rweb_cashtags_composer_attachment_enabled":
             true, "responsive_web_jetfuel_frame": true, "rweb_sports_post_context_enabled":
-            true, "responsive_web_grok_share_attachment_enabled": true, "responsive_web_grok_annotations_enabled":
-            true, "articles_preview_enabled": true, "responsive_web_edit_tweet_api_enabled":
-            true, "rweb_conversational_replies_downvote_enabled": false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled":
-            true, "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
+            true, "x_elections_post_context_enabled": true, "responsive_web_grok_share_attachment_enabled":
+            true, "responsive_web_grok_annotations_enabled": true, "articles_preview_enabled":
+            true, "responsive_web_edit_tweet_api_enabled": true, "rweb_conversational_replies_downvote_enabled":
+            false, "graphql_is_translatable_rweb_tweet_is_translatable_enabled": true,
+            "view_counts_everywhere_api_enabled": true, "longform_notetweets_consumption_enabled":
             true, "responsive_web_twitter_article_tweet_consumption_enabled": true,
             "content_disclosure_indicator_enabled": true, "content_disclosure_ai_generated_indicator_enabled":
             true, "responsive_web_grok_show_grok_translated_post": true, "responsive_web_grok_analysis_button_from_backend":
-            true, "post_ctas_fetch_enabled": false, "freedom_of_speech_not_reach_fetch_enabled":
+            true, "post_ctas_fetch_enabled": true, "freedom_of_speech_not_reach_fetch_enabled":
             true, "standardized_nudges_misinfo": true, "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled":
             true, "longform_notetweets_rich_text_read_enabled": true, "longform_notetweets_inline_media_enabled":
             false, "responsive_web_nested_quote_preview_enabled": true, "responsive_web_grok_image_annotation_enabled":
-            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_grok_community_note_auto_translation_is_enabled":
+            true, "responsive_web_grok_imagine_annotation_enabled": true, "responsive_web_made_on_x_label_enabled":
+            false, "responsive_web_grok_community_note_auto_translation_is_enabled":
             true, "responsive_web_enhance_cards_enabled": false}'
           type: string
       responses:
@@ -14358,8 +14383,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: HeY9oqJxWKHSTCoBXaWnHg
-          example: HeY9oqJxWKHSTCoBXaWnHg
+          default: 63hg1vX6Dhom1I4fAMqWyQ
+          example: 63hg1vX6Dhom1I4fAMqWyQ
           type: string
       - in: query
         name: features
@@ -15023,8 +15048,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: dQDdKtt882nl-Km98FJGSQ
-          example: dQDdKtt882nl-Km98FJGSQ
+          default: JSFuBgYJEe9FMyB4P9XwwA
+          example: JSFuBgYJEe9FMyB4P9XwwA
           type: string
       - in: query
         name: variables
@@ -15708,8 +15733,8 @@ paths:
         name: pathQueryId
         required: true
         schema:
-          default: ZFKu1DFS63hgrkLzR3Hsdw
-          example: ZFKu1DFS63hgrkLzR3Hsdw
+          default: Rf7jALCjMzGchW8lPvEIEw
+          example: Rf7jALCjMzGchW8lPvEIEw
           type: string
       - in: query
         name: variables
