@@ -6646,6 +6646,8 @@ components:
           type: integer
         reply_count:
           type: integer
+        reply_to_results:
+          $ref: '#/components/schemas/TweetPreviewDisplayTweetReplyTo'
         rest_id:
           pattern: ^[0-9]+$
           type: string
@@ -6667,6 +6669,13 @@ components:
       - quote_count
       - view_count
       - created_at
+    TweetPreviewDisplayTweetReplyTo:
+      properties:
+        rest_id:
+          pattern: ^[0-9]+$
+          type: string
+      required:
+      - rest_id
     TweetPreviewDisplayTweetViewCount:
       properties:
         count:

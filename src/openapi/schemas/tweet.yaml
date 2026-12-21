@@ -2456,6 +2456,16 @@ components:
           $ref: "./general.yaml#/components/schemas/TwitterTimeFormat"
         article_preview:
           $ref: "#/components/schemas/ArticlePreview"
+        reply_to_results:
+          $ref: "#/components/schemas/TweetPreviewDisplayTweetReplyTo"
+
+    TweetPreviewDisplayTweetReplyTo:
+      required:
+        - "rest_id"
+      properties:
+        rest_id:
+          type: string
+          pattern: "^[0-9]+$"
 
     TweetPreviewDisplayTweetViewCount:
       required:
