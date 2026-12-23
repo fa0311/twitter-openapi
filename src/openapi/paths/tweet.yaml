@@ -32,6 +32,20 @@ paths:
       # tags:
       #   - "tweet"
 
+  /graphql/{pathQueryId}/TweetEditHistory:
+    get:
+      operationId: getTweetEditHistory
+      description: get the latest version of a tweet and the earlier ones
+      responses:
+        "200":
+          description: Successful operation
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/TweetEditHistoryResponse"
+      tags:
+        - "tweet"
+
   /graphql/{pathQueryId}/Favoriters:
     get:
       operationId: getFavoriters
@@ -93,6 +107,34 @@ components:
       properties:
         tweetResult:
           $ref: "./../schemas/content.yaml#/components/schemas/ItemResult"
+
+    TweetEditHistoryResponse:
+      required:
+        - "data"
+      properties:
+        data:
+          $ref: "#/components/schemas/TweetEditHistoryResponseData"
+        errors:
+          type: array
+          items:
+            $ref: "./../response/error.yaml#/components/schemas/ErrorResponse"
+
+    TweetEditHistoryResponseData:
+      properties:
+        tweet_result_by_rest_id:
+          $ref: "#/components/schemas/TweetEditHistoryResults"
+
+    TweetEditHistoryResults:
+      properties:
+        result:
+          $ref: "#/components/schemas/TweetEditHistoryResult"
+
+    TweetEditHistoryResult:
+      required:
+        - "edit_history_timeline"
+      properties:
+        edit_history_timeline:
+          $ref: "./../schemas/timeline.yaml#/components/schemas/TimelineResult"
 
     TweetFavoritersResponse:
       required:
